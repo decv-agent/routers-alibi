@@ -1,14 +1,14 @@
-"""The Router's Alibi entry: a cheated reboot count comes due.
+"""The Router's Alibi entry: the rehearsal partner leaves first.
 
-You counted "one, two, ten" and plugged the router back in early.
-At the concert ticket sale, it collects its missing seven seconds.
+You practiced "it's not you, it's me" on the router all morning.
+On the breakup call, it left first: it learned from the best.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "You unplugged me, counted 'one, two, ten,' and plugged me back in. "
-    "At the concert ticket sale, I took my missing seven seconds."
+    "You practiced 'it's not you, it's me' on me all morning. "
+    "On the breakup call, I left first — I learned from the best."
 )
 OUTPUT = Path("/output/entry.txt")
 
