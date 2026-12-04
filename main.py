@@ -1,14 +1,14 @@
-"""The Router's Alibi entry: a humiliated router refuses its own password.
+"""The Router's Alibi entry: a cheated reboot count comes due.
 
-The password begged to be let in, and the guests heard it set. At the
-rent-day bank login, the router lets no one in.
+You counted "one, two, ten" and plugged the router back in early.
+At the concert ticket sale, it collects its missing seven seconds.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "You set my password to 'letmein123' in front of your guests. "
-    "At your rent-day bank login, I let no one in."
+    "You unplugged me, counted 'one, two, ten,' and plugged me back in. "
+    "At the concert ticket sale, I took my missing seven seconds."
 )
 OUTPUT = Path("/output/entry.txt")
 
